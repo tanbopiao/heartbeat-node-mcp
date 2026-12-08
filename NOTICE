@@ -1,0 +1,7 @@
+heartbeat-node-mcp / self-healing-engine-mcp (备料稿)
+Copyright (c) 2026 tanbopiao (火斗云智 AIOS)
+
+This project is licensed under the MIT License.
+Distilled and reimplemented from the GengGu (更鼓) heartbeat-node and
+Nvwa (女娲) self-healing engine patterns of the Huodou AIOS system.
+No third-party code is included; design inspiration only.

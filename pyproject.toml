@@ -1,0 +1,19 @@
+[project]
+name = "heartbeat-node-mcp"
+version = "0.1.0.dev0"
+description = "Standard heartbeat channel MCP server for agent liveness observability"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["mcp", "heartbeat", "liveness", "agent", "observability"]
+dependencies = ["mcp>=1.0.0"]
+
+[project.scripts]
+heartbeat-node-mcp = "heartbeat_node_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/heartbeat_node_mcp"]

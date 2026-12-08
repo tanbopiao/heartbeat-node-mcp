@@ -1,0 +1,6 @@
+# heartbeat-node-mcp
+
+> MCP server for agent liveness observability via a standard heartbeat channel.
+
+- README: usage, tool list, configuration via environment variables.
+- Zero external network calls; local JSON state; config externalized.
